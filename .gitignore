@@ -107,7 +107,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 .idea
 env/
@@ -121,7 +120,6 @@ venv.bak/
 .spyproject
 
 # VSCode project settings
-.vscode/
 
 # Rope project settings
 .ropeproject
@@ -173,3 +171,5 @@ calibration_*.npy
 ignore
 exports
 pretrain
+config.bat
+node_modules

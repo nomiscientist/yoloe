@@ -1,5 +1,6 @@
 # Ultralytics YOLO 🚀, AGPL-3.0 license
 
+import utils.session
 import shutil
 import subprocess
 import sys
